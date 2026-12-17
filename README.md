@@ -20,7 +20,7 @@ until 5 minutes have passed. The only feature beyond that is Chromecast. Login: 
 
 ## Videos
 
-1. Put the recordings in `videos/` (gitignored), named so they sort: `1.mp4`, `2.mp4`, … (a number first).
+1. Put the recordings in `videos/` (they are in git), named so they sort: `1.mp4`, `2.mp4`, … (a number first).
 2. `npm run videos` writes `video-host/public/videos/NN.mp4` (lossless remux with faststart; non-H.264 files are re-encoded)
    and `src/lib/clips.generated.ts` with each clip's length.
 3. `cd video-host && vercel.cmd --prod --yes` publishes them.
